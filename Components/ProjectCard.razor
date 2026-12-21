@@ -1,0 +1,38 @@
+﻿<article class="proj @(Flip ? "flip" : "")">
+    @if (Project.Image is not null)
+    {
+        <div class="media">
+            <img src="@Project.Image" alt="@Project.ImageAlt" />
+        </div>
+    }
+    <div>
+        <span class="status">@Project.Status</span>
+        <h3>@Project.Title</h3>
+        <p class="pitch">@Project.Pitch</p>
+
+        <h4>Systems I've built</h4>
+        <ul>
+            @foreach (var system in Project.Systems)
+            {
+                <li>@system</li>
+            }
+        </ul>
+
+        <div class="chips">
+            @foreach (var tech in Project.Tech)
+            {
+                <span>@tech</span>
+            }
+        </div>
+
+        @if (Project.CodeUrl is not null)
+        {
+            <a class="code-link" href="@Project.CodeUrl" target="_blank" rel="noopener">View the code on GitHub →</a>
+        }
+    </div>
+</article>
+
+@code {
+    [Parameter, EditorRequired] public Project Project { get; set; } = default!;
+    [Parameter] public bool Flip { get; set; }
+}

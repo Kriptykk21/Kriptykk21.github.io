@@ -1,0 +1,87 @@
+﻿@page "/"
+
+<PageTitle>Mihály Fábrik – Gameplay Programmer</PageTitle>
+
+<section class="hero">
+    <div class="wrap">
+        <div class="role">Junior gameplay programmer · Unity, C# / .NET</div>
+        <h1>I build the systems that make games feel alive.</h1>
+        <p>Gameplay programmer based in Friedberg, near Frankfurt. I build RTS mechanics, resource economies, AI and ability systems in Unity. Right now I'm working on a dark-fantasy RTS and a cozy first-person puzzle game.</p>
+        <div class="cta">
+            <a class="btn fill" href="#work">See my projects</a>
+            <a class="btn" href="#contact">Get in touch</a>
+        </div>
+    </div>
+</section>
+
+<section id="work" class="work wrap">
+    <h2>Projects</h2>
+    @for (int i = 0; i < ProjectData.All.Count; i++)
+    {
+        <ProjectCard Project="ProjectData.All[i]" Flip="i % 2 == 1" />
+    }
+</section>
+
+<section id="skills" class="skills">
+    <div class="wrap">
+        <h2>Skills</h2>
+        <div class="skill-grid">
+            @foreach (var group in skillGroups)
+            {
+                <div>
+                    <h3>@group.Title</h3>
+                    <ul>
+                        @foreach (var item in group.Items)
+                        {
+                            <li>@item</li>
+                        }
+                    </ul>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about wrap">
+    <h2>About me</h2>
+    <div>
+        <p>I'm Mihály Fábrik, a junior gameplay programmer based in Friedberg, near Frankfurt. I learned Unity by building complete game systems, and I keep sharpening my C# in one-on-one programming classes.</p>
+        <p>I build my games alongside a full-time job, so I've learned to scope work tightly, finish features and keep my projects organised in Git.</p>
+        <p>What I enjoy most is gameplay programming: economies, interaction systems and the small details that make controls feel good. I'm looking for a full-time gameplay programmer role, remote or hybrid in the Rhein-Main area.</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="wrap">
+        <h2>Let's make something.</h2>
+        <p>Open to gameplay programmer and junior Unity developer roles. Remote, or hybrid near Frankfurt.</p>
+        <div class="contact-grid">
+            @foreach (var link in contactLinks)
+            {
+                <a href="@link.Url" target="_blank" rel="noopener">
+                    <span>@link.Label</span>
+                    <b>@link.Text</b>
+                </a>
+            }
+        </div>
+    </div>
+</section>
+
+@code {
+    private record SkillGroup(string Title, string[] Items);
+    private record ContactLink(string Label, string Text, string Url);
+
+    private readonly SkillGroup[] skillGroups =
+    {
+        new("Engine & code", new[] { "C# / .NET", "Unity (2D & 3D)", "Gameplay systems", "Object-oriented design" }),
+        new("Tools", new[] { "Visual Studio", "Git & GitHub", "Unity editor tools", "Blazor" }),
+        new("Languages", new[] { "Hungarian · native", "English · fluent", "German · B1", "Serbian · B1" })
+    };
+
+    private readonly ContactLink[] contactLinks =
+    {
+        new("Email", "misi.fabrik.21@gmail.com", "mailto:misi.fabrik.21@gmail.com"),
+        new("LinkedIn", "mihaly-fabrik-dev", "https://www.linkedin.com/in/mihaly-fabrik-dev/"),
+        new("GitHub", "Kriptykk21", "https://github.com/Kriptykk21")
+    };
+}

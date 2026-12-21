@@ -1,12 +1,12 @@
 ﻿@page "/"
 
-<PageTitle>Mihály Fábrik – Gameplay Programmer</PageTitle>
+<PageTitle>Mihály Fábrik – Gameplay & C# Developer</PageTitle>
 
 <section class="hero">
     <div class="wrap">
-        <div class="role">Junior gameplay programmer · Unity, C# / .NET</div>
+        <div class="role">Junior gameplay programmer & C# developer · Unity, .NET, Blazor</div>
         <h1>I build the systems that make games feel alive.</h1>
-        <p>Gameplay programmer based in Friedberg, near Frankfurt. I build RTS mechanics, resource economies, AI and ability systems in Unity. Right now I'm working on a dark-fantasy RTS and a cozy first-person puzzle game.</p>
+        <p>Developer based in Friedberg, near Frankfurt. I build RTS mechanics, resource economies, AI and ability systems in Unity, and web apps with C#, .NET and Blazor, like this site. Right now I'm working on a dark-fantasy RTS and a cozy first-person puzzle game.</p>
         <div class="cta">
             <a class="btn fill" href="#work">See my projects</a>
             <a class="btn" href="#contact">Get in touch</a>
@@ -45,16 +45,16 @@
 <section id="about" class="about wrap">
     <h2>About me</h2>
     <div>
-        <p>I'm Mihály Fábrik, a junior gameplay programmer based in Friedberg, near Frankfurt. I learned Unity by building complete game systems, and I keep sharpening my C# in one-on-one programming classes.</p>
-        <p>I build my games alongside a full-time job, so I've learned to scope work tightly, finish features and keep my projects organised in Git.</p>
-        <p>What I enjoy most is gameplay programming: economies, interaction systems and the small details that make controls feel good. I'm looking for a full-time gameplay programmer role, remote or hybrid in the Rhein-Main area.</p>
+        <p>I'm Mihály Fábrik, a junior developer based in Friedberg, near Frankfurt. I learned Unity by building complete game systems, and I keep sharpening my C# in one-on-one programming classes.</p>
+        <p>I build my projects alongside a full-time job, so I've learned to scope work tightly, finish features and keep everything organised in Git.</p>
+        <p>What I enjoy most is building systems: game economies, interaction systems, and clean, data-driven code. I built this site with Blazor and deploy it automatically with GitHub Actions. I'm looking for a full-time role in gameplay programming or C# / .NET web development, remote or hybrid in the Rhein-Main area.</p>
     </div>
 </section>
 
 <section id="contact" class="contact">
     <div class="wrap">
         <h2>Let's make something.</h2>
-        <p>Open to gameplay programmer and junior Unity developer roles. Remote, or hybrid near Frankfurt.</p>
+        <p>Open to gameplay programmer, Unity developer and junior C# / .NET developer roles. Remote, or hybrid near Frankfurt.</p>
         <div class="contact-grid">
             @foreach (var link in contactLinks)
             {
@@ -73,8 +73,9 @@
 
     private readonly SkillGroup[] skillGroups =
     {
-        new("Engine & code", new[] { "C# / .NET", "Unity (2D & 3D)", "Gameplay systems", "Object-oriented design" }),
-        new("Tools", new[] { "Visual Studio", "Git & GitHub", "Unity editor tools", "Blazor" }),
+        new("Games", new[] { "Unity (2D & 3D)", "Gameplay systems", "Game AI", "Unity editor tools" }),
+        new("C# & web", new[] { "C# / .NET", "Blazor", "Object-oriented design", "GitHub Actions (CI/CD)" }),
+        new("Tools", new[] { "Visual Studio", "Git & GitHub" }),
         new("Languages", new[] { "Hungarian · native", "English · fluent", "German · B1", "Serbian · B1" })
     };
 

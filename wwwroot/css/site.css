@@ -370,3 +370,24 @@ a {
         grid-template-columns: 1fr;
     }
 }
+/* Tall phone screenshots and the link row */
+.proj .media.phone {
+    aspect-ratio: auto;
+    height: 440px;
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+}
+
+    .proj .media.phone img {
+        width: auto;
+        height: 100%;
+        object-fit: contain;
+        border-radius: 18px;
+    }
+
+.links-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+}

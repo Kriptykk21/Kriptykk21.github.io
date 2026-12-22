@@ -7,6 +7,25 @@ public static class ProjectData
     public static readonly IReadOnlyList<Project> All = new List<Project>
     {
         new(
+            Title: "TaskKeep",
+            Status: "Live · Blazor PWA · .NET 11",
+            Pitch: "A medieval town builder powered by your real-life tasks. Complete quests in real life, earn gold, and grow your own kingdom. Installable on iPhone and works offline.",
+            Image: "images/taskkeep.jpeg",
+            ImageAlt: "TaskKeep on iPhone: the Town screen with building cards and gold",
+            Systems: new[]
+            {
+                "Game rules in a separate C# library with no UI dependency, ready to reuse in a .NET MAUI app.",
+                "Daily reward limits tested with .NET's TimeProvider and a fake clock.",
+                "Versioned save data: snapshot records serialized to JSON in local storage.",
+                "Reusable Blazor components using the \"data down, events up\" pattern.",
+                "53 xUnit tests that run on every push before GitHub Actions deploys the app."
+            },
+            Tech: new[] { "C#", ".NET 11", "Blazor PWA", "xUnit", "GitHub Actions" },
+            CodeUrl: "https://github.com/Kriptykk21/TaskKeep",
+            LiveUrl: "https://kriptykk21.github.io/TaskKeep/",
+            PhoneImage: true),
+
+        new(
             Title: "Ashen Dominion",
             Status: "In development · 3D · Unity",
             Pitch: "A dark-fantasy real-time strategy game where light is the core resource. The combat is StarCraft-style: unit control, micro and hard counters.",

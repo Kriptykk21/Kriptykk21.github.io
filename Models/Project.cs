@@ -8,4 +8,6 @@ public record Project(
     string? ImageAlt,
     string[] Systems,
     string[] Tech,
-    string? CodeUrl);
+    string? CodeUrl,
+    string? LiveUrl = null,
+    bool PhoneImage = false);

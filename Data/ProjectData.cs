@@ -9,16 +9,16 @@ public static class ProjectData
         new(
             Title: "TaskKeep",
             Status: "Live · Blazor PWA · .NET 11",
-            Pitch: "A medieval town builder powered by your real-life tasks. Complete quests in real life, earn gold, and grow your own kingdom. Installable on iPhone and works offline.",
+            Pitch: "A habit and task app disguised as a medieval city builder. Complete real-life quests, earn gold, and grow an isometric town where every building has a job: daily harvests, habit streaks, a forge, market deals and achievements. Installable on iPhone and works offline.",
             Image: "images/taskkeep.jpeg",
-            ImageAlt: "TaskKeep on iPhone: the Town screen with building cards and gold",
+            ImageAlt: "TaskKeep on iPhone: an isometric medieval town with buildings, trees and a lake",
             Systems: new[]
             {
-                "Game rules in a separate C# library with no UI dependency, ready to reuse in a .NET MAUI app.",
-                "Daily reward limits tested with .NET's TimeProvider and a fake clock.",
-                "Versioned save data: snapshot records serialized to JSON in local storage.",
-                "Reusable Blazor components using the \"data down, events up\" pattern.",
-                "53 xUnit tests that run on every push before GitHub Actions deploys the app."
+                "8 × 8 isometric map with free placement: a ghost building follows the mouse or finger and turns green or red, plus drag and pinch-to-zoom.",
+                "Every building has a job: farm harvests, Tavern habits with streaks, Blacksmith upgrades, daily Market deals and Castle achievements with titles.",
+                "All game rules in a separate C# library with no UI, ready to reuse in a .NET MAUI app.",
+                "Testable time with .NET's TimeProvider, a versioned save format (v10, every old save still loads) and deterministic daily deals.",
+                "XXX xUnit tests that run on every push before GitHub Actions deploys the app."
             },
             Tech: new[] { "C#", ".NET 11", "Blazor PWA", "xUnit", "GitHub Actions" },
             CodeUrl: "https://github.com/Kriptykk21/TaskKeep",
